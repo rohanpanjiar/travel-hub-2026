@@ -238,7 +238,7 @@
     <button class="nav-tab" onclick="showTab('deals', this)">Deals & Points</button>
     <button class="nav-tab" onclick="showTab('explore', this)">Explore</button>
   </nav>
-  <div class="last-updated">Updated Apr 11, 2026</div>
+  <div class="last-updated">Updated Apr 11, 2026 — Vienna confirmed, Isla Mucura & Baja corrected to Dec 2025</div>
 </div>
 
 <div class="main">
@@ -253,20 +253,21 @@
       <div class="alert alert-yellow">🏨 Seoul (Sep 2–10): Flight confirmed (68K miles) — book hotel NOW</div>
       <div class="alert alert-yellow">🏨 Tunisia (Oct 20–28): Flight confirmed ($1,347) — no hotel booked</div>
       <div class="alert alert-green">✅ Buenos Aires: FULLY BOOKED — May 21–28, flights (HILYAD) + Airbnb Armenia 1933</div>
-      <div class="alert alert-green">✅ Split/Croatia: Jul 7–13, Airbnb + Hertz car confirmed</div>
+      <div class="alert alert-green">✅ Vienna: Jun 29–Jul 4, Hotel Indigo Naschmarkt confirmed (2 rooms, $2,220)</div>
+      <div class="alert alert-green">✅ Split/Croatia: Jul 7–13, Airbnb Garden Residence + Pansion Martin hotel + Hertz car ✓</div>
     </div>
 
     <!-- STAT ROW -->
     <div class="grid-4 section-gap">
       <div class="stat-card">
-        <div class="stat-number" style="color:var(--green)">8</div>
+        <div class="stat-number" style="color:var(--green)">7</div>
         <div class="stat-label">Trips This Year</div>
-        <div class="stat-sub">Banff · BA · Lisbon · Split · Seoul · Tunis · Colombia · Baja</div>
+        <div class="stat-sub">Banff · BA · Lisbon · Vienna · Split · Seoul · Tunis</div>
       </div>
       <div class="stat-card">
-        <div class="stat-number" style="color:var(--red)">4</div>
+        <div class="stat-number" style="color:var(--red)">5</div>
         <div class="stat-label">Action Items</div>
-        <div class="stat-sub">Banff hotel · LIS flight · Seoul hotel · Tunis hotel</div>
+        <div class="stat-sub">Banff hotel · LIS/VIE flights · Vienna→Split flight · Seoul hotel · Tunis hotel</div>
       </div>
       <div class="stat-card">
         <div class="stat-number" style="color:var(--accent)">68K</div>
@@ -319,8 +320,18 @@
 
           <div style="display:flex;justify-content:space-between;align-items:center;padding:10px;background:rgba(16,185,129,0.05);border:1px solid rgba(16,185,129,0.2);border-radius:8px">
             <div>
+              <div style="font-size:13px;font-weight:700">🇦🇹 Vienna, Austria</div>
+              <div style="font-size:11px;color:var(--muted)">Jun 29–Jul 4 · Hotel Indigo Naschmarkt ✓ (2 rooms)</div>
+            </div>
+            <div style="text-align:right">
+              <span class="badge badge-yellow">Flight Needed</span>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px;background:rgba(16,185,129,0.05);border:1px solid rgba(16,185,129,0.2);border-radius:8px">
+            <div>
               <div style="font-size:13px;font-weight:700">🇭🇷 Split / Croatia</div>
-              <div style="font-size:11px;color:var(--muted)">Jul 7–13 · Airbnb ✓ · Hertz car ✓</div>
+              <div style="font-size:11px;color:var(--muted)">Jul 7–13 · Airbnb ✓ · Pansion Martin ✓ · Hertz car ✓</div>
             </div>
             <div style="text-align:right">
               <span class="badge badge-yellow">Flight Needed</span>
@@ -344,26 +355,6 @@
             </div>
             <div style="text-align:right">
               <span class="badge badge-yellow">Hotel Needed</span>
-            </div>
-          </div>
-
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px;background:rgba(16,185,129,0.05);border:1px solid rgba(16,185,129,0.2);border-radius:8px">
-            <div>
-              <div style="font-size:13px;font-weight:700">🇨🇴 Isla Mucura, Colombia</div>
-              <div style="font-size:11px;color:var(--muted)">Dec 18 · Hotel Isla Mucura ✓</div>
-            </div>
-            <div style="text-align:right">
-              <span class="badge badge-yellow">Flight Needed</span>
-            </div>
-          </div>
-
-          <div style="display:flex;justify-content:space-between;align-items:center;padding:10px;background:rgba(16,185,129,0.05);border:1px solid rgba(16,185,129,0.2);border-radius:8px">
-            <div>
-              <div style="font-size:13px;font-weight:700">🇲🇽 Baja Mexico Road Trip</div>
-              <div style="font-size:11px;color:var(--muted)">Dec 27–Jan 2 · 4 hotels/Airbnbs ✓</div>
-            </div>
-            <div style="text-align:right">
-              <span class="badge badge-yellow">Flight Needed</span>
             </div>
           </div>
 
@@ -396,7 +387,7 @@
         </div>
         <div class="todo-item">
           <div class="todo-check" onclick="this.classList.toggle('checked')"></div>
-          <div class="todo-text">Book flight LAX → Split (SPU) for Europe summer leg (Lisbon Jun 23 → Split Jul 7). Check LIS→SPU connection.<span class="todo-priority p-med">MED</span></div>
+          <div class="todo-text">Book Europe summer flights: LAX→LIS (Jun 23) + LIS→VIE (Jun 29) + VIE→SPU (Jul 4–7) — chain complete once all 3 legs booked<span class="todo-priority p-med">MED</span></div>
         </div>
         <div class="todo-item">
           <div class="todo-check" onclick="this.classList.toggle('checked')"></div>
@@ -408,11 +399,7 @@
         </div>
         <div class="todo-item">
           <div class="todo-check" onclick="this.classList.toggle('checked')"></div>
-          <div class="todo-text">Book Colombia (Isla Mucura) flight from LAX — Dec 18<span class="todo-priority p-low">LOW</span></div>
-        </div>
-        <div class="todo-item">
-          <div class="todo-check" onclick="this.classList.toggle('checked')"></div>
-          <div class="todo-text">Book Baja Mexico flights (La Paz / Loreto) for Dec 27–Jan 2 road trip<span class="todo-priority p-low">LOW</span></div>
+          <div class="todo-text">Book flight LIS → VIE (Vienna) for Jun 29 — Hotel Indigo Naschmarkt confirmed<span class="todo-priority p-med">MED</span></div>
         </div>
       </div>
     </div>
@@ -619,7 +606,7 @@
         </div>
         <div>
           <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book Sintra day trip and Alfama walking route<span class="todo-priority p-low">LOW</span></div></div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Plan onward travel LIS → SPU (Split) for Jul 7<span class="todo-priority p-med">MED</span></div></div>
+          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book LIS → VIE flight for Jun 29 (Vienna Hotel Indigo confirmed Jun 29–Jul 4)<span class="todo-priority p-med">MED</span></div></div>
         </div>
       </div>
     </div>
@@ -630,11 +617,12 @@
         <div>
           <div class="trip-dest">🇭🇷 Split & Adriatic, Croatia</div>
           <div class="trip-dates">July 7–13, 2026 · 6 nights · Podstrana + island hopping</div>
-          <div style="margin-top:8px;display:flex;gap:6px">
+          <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">
             <span class="badge badge-green">Airbnb ✓ Garden Residence</span>
+            <span class="badge badge-green">Pansion Martin ✓</span>
             <span class="badge badge-green">Hertz Car ✓</span>
             <span class="badge badge-blue">Ultra Europe Jul 10–12</span>
-            <span class="badge badge-red">Flight Needed</span>
+            <span class="badge badge-red">Flight VIE→SPU Needed</span>
           </div>
         </div>
         <div class="trip-flag">⛵</div>
@@ -647,9 +635,9 @@
           <div class="booking-row"><span class="booking-label">Host / Address</span><span class="booking-value">Jase · Put Starog sela 39, Podstrana</span></div>
           <div class="booking-row"><span class="booking-label">Cost / Guests</span><span class="booking-value">$1,586.45 · 3 adults · Jul 7–13</span></div>
           <div class="booking-row"><span class="booking-label">Hertz Car Rental</span><span class="badge badge-green">✓ Confirmed · Itinerary #73375798019024 · Jul 7</span></div>
+          <div class="booking-row"><span class="booking-label">Pansion Martin, Podstrana</span><span class="badge badge-green">✓ Confirmed · Delta Stays #73375792717247 · $3,175.68 · 2 rooms · Jul 7–13</span></div>
           <div class="booking-row"><span class="booking-label">Guesthouse Imperator</span><span class="badge badge-red">CANCELLED (Delta Stays) ✗</span></div>
-          <div class="booking-row"><span class="booking-label">Hotel Indigo Vienna (Jun 29–Jul 5)</span><span class="badge badge-red">CANCELLED ✗ — Vienna leg dropped</span></div>
-          <div class="booking-row"><span class="booking-label">Flight (LIS/LAX → SPU)</span><span class="badge badge-red">Not booked</span></div>
+          <div class="booking-row"><span class="booking-label">Flight (VIE → SPU)</span><span class="badge badge-red">Not booked — chain from Vienna Jul 4</span></div>
         </div>
         <div>
           <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--accent)"></span>Intel & Activities</div>
@@ -662,12 +650,61 @@
       <div class="card-title" style="margin-top:16px;margin-bottom:8px"><span class="dot" style="background:var(--red)"></span>To-Do</div>
       <div class="grid-2">
         <div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book flight to Split (SPU) — chain from Lisbon Jun 23–26 → Split Jul 7<span class="todo-priority p-high">HIGH</span></div></div>
+          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book flight VIE → SPU (Jul 4 or 7) — chain Vienna Jul 4 departure → Split Jul 7<span class="todo-priority p-high">HIGH</span></div></div>
           <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Buy Ultra Europe tickets (July 10–12) — sells out fast<span class="todo-priority p-high">HIGH</span></div></div>
         </div>
         <div>
           <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Research Vis or Lastovo island boat trip / ferry schedule from Split<span class="todo-priority p-low">LOW</span></div></div>
           <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Confirm check-in with host Jase at Put Starog sela 39<span class="todo-priority p-med">MED</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIENNA -->
+    <div class="trip-card booked" style="margin-bottom:20px">
+      <div class="trip-header">
+        <div>
+          <div class="trip-dest">🇦🇹 Vienna, Austria</div>
+          <div class="trip-dates">June 29 – July 4, 2026 · 5 nights · Rechte Wienzeile, Naschmarkt</div>
+          <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">
+            <span class="badge badge-green">Hotel ✓ Hotel Indigo Naschmarkt</span>
+            <span class="badge badge-green">2 Rooms · 4 Adults</span>
+            <span class="badge badge-red">Flights Needed</span>
+          </div>
+        </div>
+        <div class="trip-flag">🎼</div>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--green)"></span>Booking Status</div>
+          <div class="booking-row"><span class="booking-label">Hotel Indigo Vienna – Naschmarkt by IHG</span><span class="badge badge-green">✓ Confirmed · Delta Stays #73372128850417</span></div>
+          <div class="booking-row"><span class="booking-label">Address</span><span class="booking-value">Rechte Wienzeile 87, Vienna 1050, Austria</span></div>
+          <div class="booking-row"><span class="booking-label">Dates</span><span class="booking-value">Jun 29 – Jul 4, 2026 · Check-in 3PM · Check-out Noon</span></div>
+          <div class="booking-row"><span class="booking-label">Room 1</span><span class="booking-value">Standard Queen (Balkon) · 2 adults</span></div>
+          <div class="booking-row"><span class="booking-label">Room 2</span><span class="booking-value">Standard Queen (Balkon) · 2 adults</span></div>
+          <div class="booking-row"><span class="booking-label">Total Cost</span><span class="booking-value">$2,220.66 · Free cancellation until Jun 22</span></div>
+          <div class="booking-row"><span class="booking-label">Flight (LIS → VIE)</span><span class="badge badge-red">Not booked — book after Lisbon Jun 26</span></div>
+          <div class="booking-row"><span class="booking-label">Flight (VIE → SPU)</span><span class="badge badge-red">Not booked — depart Jul 4 or 7 to Split</span></div>
+        </div>
+        <div>
+          <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--accent)"></span>Interest-Aligned Intel</div>
+          <div class="intel-item"><div class="intel-cat">🎵 Electronic / Techno</div><div class="intel-text">Pratersauna — one of Europe's best techno clubs, open-air in summer. Grelle Forelle on the Danube Canal. Vienna's underground scene is world-class in June/July.</div></div>
+          <div class="intel-item"><div class="intel-cat">👕 Fashion</div><div class="intel-text">Naschmarkt area has independent designer boutiques. Dorotheum auction house for vintage luxury. Vienna's fashion scene blends high-end heritage with contemporary.</div></div>
+          <div class="intel-item"><div class="intel-cat">🍽️ Culinary</div><div class="intel-text">Naschmarkt (Europe's best open-air market, steps from hotel) — try Sacher Torte at Hotel Sacher, Figlmüller for Wiener Schnitzel, Meixner's for Viennese classics.</div></div>
+          <div class="intel-item"><div class="intel-cat">🏛️ Culture</div><div class="intel-text">Belvedere Palace (Klimt's The Kiss), Vienna State Opera (summer season), Kunsthistorisches Museum, Prater park + giant Ferris wheel.</div></div>
+        </div>
+      </div>
+
+      <div class="card-title" style="margin-top:16px;margin-bottom:8px"><span class="dot" style="background:var(--red)"></span>To-Do</div>
+      <div class="grid-2">
+        <div>
+          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book LIS → VIE flight for Jun 29 — Ryanair, EasyJet, or Austrian from Lisbon<span class="todo-priority p-high">HIGH</span></div></div>
+          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book VIE → SPU (Split) for Jul 4 or 7 — connect from Vienna to Croatia<span class="todo-priority p-high">HIGH</span></div></div>
+        </div>
+        <div>
+          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Research Pratersauna Vienna dates in early July — techno summer season<span class="todo-priority p-med">MED</span></div></div>
+          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book Naschmarkt walking tour / Belvedere tickets in advance<span class="todo-priority p-low">LOW</span></div></div>
         </div>
       </div>
     </div>
@@ -764,90 +801,6 @@
       </div>
     </div>
 
-    <!-- COLOMBIA ISLA MUCURA -->
-    <div class="trip-card researching" style="margin-bottom:20px">
-      <div class="trip-header">
-        <div>
-          <div class="trip-dest">🇨🇴 Isla Mucura, Colombia</div>
-          <div class="trip-dates">December 18, 2026 · Caribbean Islands, San Bernardo Archipelago</div>
-          <div style="margin-top:8px;display:flex;gap:6px">
-            <span class="badge badge-green">Hotel ✓ Hotel Isla Mucura</span>
-            <span class="badge badge-red">Flight Needed</span>
-          </div>
-        </div>
-        <div class="trip-flag">🏝️</div>
-      </div>
-
-      <div class="grid-2">
-        <div>
-          <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--green)"></span>Booking Status</div>
-          <div class="booking-row"><span class="booking-label">Hotel Isla Mucura</span><span class="badge badge-green">✓ Confirmed · Booking.com: 6684070752</span></div>
-          <div class="booking-row"><span class="booking-label">Check-In</span><span class="booking-value">December 18, 2026</span></div>
-          <div class="booking-row"><span class="booking-label">Flight to Cartagena/Tolu</span><span class="badge badge-red">Not booked</span></div>
-          <div class="booking-row"><span class="booking-label">Getting There</span><span class="booking-value">Fly to Cartagena (CTG) or Tolu → speedboat to Isla Mucura</span></div>
-        </div>
-        <div>
-          <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--accent)"></span>Intel</div>
-          <div class="intel-item"><div class="intel-cat">🏝️ About Isla Mucura</div><div class="intel-text">Remote Caribbean island in the San Bernardo archipelago, 3hr speedboat from Tolu. Crystal water, no cars, no party scene — pure relaxation. One of Colombia's best-kept secrets.</div></div>
-          <div class="intel-item"><div class="intel-cat">🤿 Activities</div><div class="intel-text">Snorkeling and diving on pristine reefs, hammock huts over the water, fresh seafood, kayaking between islands.</div></div>
-        </div>
-      </div>
-
-      <div class="card-title" style="margin-top:16px;margin-bottom:8px"><span class="dot" style="background:var(--accent)"></span>To-Do</div>
-      <div class="grid-2">
-        <div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book flight LAX → Cartagena (CTG) or Tolu — arrive Dec 18<span class="todo-priority p-med">MED</span></div></div>
-        </div>
-        <div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Confirm boat transfer logistics to Isla Mucura from Tolu dock<span class="todo-priority p-low">LOW</span></div></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- BAJA MEXICO ROAD TRIP -->
-    <div class="trip-card researching">
-      <div class="trip-header">
-        <div>
-          <div class="trip-dest">🇲🇽 Baja California Sur Road Trip</div>
-          <div class="trip-dates">December 27, 2026 – January 2, 2027 · La Paz → Loreto → Todos Santos</div>
-          <div style="margin-top:8px;display:flex;gap:6px">
-            <span class="badge badge-green">4 Hotels/Airbnbs ✓</span>
-            <span class="badge badge-red">Flight Needed</span>
-          </div>
-        </div>
-        <div class="trip-flag">🌵</div>
-      </div>
-
-      <div class="grid-2">
-        <div>
-          <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--green)"></span>Accommodation Status</div>
-          <div class="booking-row"><span class="booking-label">Hotel Casa Coronel, La Paz</span><span class="badge badge-green">✓ Booking.com: 5486324910 · Dec 27</span></div>
-          <div class="booking-row"><span class="booking-label">La Mision Loreto, Loreto</span><span class="badge badge-green">✓ Booking.com: 5097370071 · Dec 28</span></div>
-          <div class="booking-row"><span class="booking-label">Porto Vacanze @ Laiva, La Paz</span><span class="badge badge-green">✓ Airbnb · Dec 31–Jan 2</span></div>
-          <div class="booking-row"><span class="booking-label">Hotel Casa Tota, Todos Santos</span><span class="badge badge-green">✓ Booking.com: 5629239028 · Jan 2</span></div>
-          <div class="booking-row"><span class="booking-label">Flight LAX → LAP (La Paz)</span><span class="badge badge-red">Not booked</span></div>
-        </div>
-        <div>
-          <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--accent)"></span>Intel</div>
-          <div class="intel-item"><div class="intel-cat">🌅 New Year's in Baja</div><div class="intel-text">La Paz is one of Mexico's most charming cities — Malecón promenade, whale shark swimming (Dec–Mar season!), pristine Balandra beach. Todos Santos is a bohemian art town 1hr north of Cabo.</div></div>
-          <div class="intel-item"><div class="intel-cat">🦈 Wildlife</div><div class="intel-text">Whale shark season Dec–Mar in La Paz Bay — world's best guaranteed sightings. Book a boat tour in advance.</div></div>
-          <div class="intel-item"><div class="intel-cat">🍽️ Food</div><div class="intel-text">Todos Santos: Hotel California restaurant, Jazamango (farm-to-table by a James Beard nominee), El Refugio. La Paz: fresh tacos de marlín and agua de Jamaica.</div></div>
-        </div>
-      </div>
-
-      <div class="card-title" style="margin-top:16px;margin-bottom:8px"><span class="dot" style="background:var(--accent)"></span>To-Do</div>
-      <div class="grid-2">
-        <div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book LAX → La Paz (LAP) or Los Cabos (SJD) flight for Dec 27<span class="todo-priority p-low">LOW</span></div></div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book whale shark tour in La Paz (limited spots, book 30 days out)<span class="todo-priority p-low">LOW</span></div></div>
-        </div>
-        <div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Reserve car rental for the Loreto → La Paz → Todos Santos loop<span class="todo-priority p-low">LOW</span></div></div>
-          <div class="todo-item"><div class="todo-check" onclick="this.classList.toggle('checked')"></div><div class="todo-text">Book Jazamango (Todos Santos) — James Beard chef, reservations required<span class="todo-priority p-low">LOW</span></div></div>
-        </div>
-      </div>
-    </div>
-
   </div>
 
   <!-- ═══════════════════════════════════════════════════ CALENDAR TAB -->
@@ -867,7 +820,7 @@
               <div class="cal-date-block"><div class="cal-date-num" style="color:var(--red)">16</div><div class="cal-date-day">Thu</div></div>
               <div class="cal-event-info">
                 <div class="cal-event-dest">🇨🇦 Banff Departs — WestJet/Delta G846HD</div>
-                <div class="cal-event-detail">LAX → YYC · Hotel CANCELLED — must book replacement ASAP</div>
+                <div class="cal-event-detail">LAX → YYC · Hotel CANCELLED — must book replacement ASAP · Alt Hotel Calgary Apr 20–21 ✓</div>
               </div>
             </div>
             <div class="cal-event">
@@ -915,7 +868,15 @@
               <div class="cal-date-block"><div class="cal-date-num" style="color:var(--accent3)">26</div><div class="cal-date-day">Fri</div></div>
               <div class="cal-event-info">
                 <div class="cal-event-dest">🇵🇹 Lisbon Departs</div>
-                <div class="cal-event-detail">3 nights · Travel gap Jun 26 → Jul 7 (Vienna cancelled)</div>
+                <div class="cal-event-detail">3 nights · Gap Jun 26–29 → Book LIS→VIE for Jun 29</div>
+              </div>
+            </div>
+            <div class="cal-event">
+              <div class="cal-bar bar-purple"></div>
+              <div class="cal-date-block"><div class="cal-date-num" style="color:var(--accent2)">29</div><div class="cal-date-day">Mon</div></div>
+              <div class="cal-event-info">
+                <div class="cal-event-dest">🇦🇹 Vienna Arrives — Hotel Indigo Naschmarkt ✓</div>
+                <div class="cal-event-detail">Rechte Wienzeile 87 · 2 rooms · $2,220.66 · Delta Stays #73372128850417</div>
               </div>
             </div>
           </div>
@@ -923,11 +884,19 @@
           <div class="cal-month">
             <div class="cal-month-name">July 2026</div>
             <div class="cal-event">
+              <div class="cal-bar bar-purple"></div>
+              <div class="cal-date-block"><div class="cal-date-num" style="color:var(--accent2)">4</div><div class="cal-date-day">Sat</div></div>
+              <div class="cal-event-info">
+                <div class="cal-event-dest">🇦🇹 Vienna Departs</div>
+                <div class="cal-event-detail">5 nights total · Book VIE → SPU (Split) for Jul 4–7</div>
+              </div>
+            </div>
+            <div class="cal-event">
               <div class="cal-bar bar-blue"></div>
               <div class="cal-date-block"><div class="cal-date-num" style="color:var(--accent)">7</div><div class="cal-date-day">Tue</div></div>
               <div class="cal-event-info">
-                <div class="cal-event-dest">🇭🇷 Split/Croatia — Airbnb + Hertz Car ✓</div>
-                <div class="cal-event-detail">Garden Residence, Podstrana · Car rental from Jul 7</div>
+                <div class="cal-event-dest">🇭🇷 Split/Croatia — Airbnb + Pansion Martin + Hertz Car ✓</div>
+                <div class="cal-event-detail">Garden Residence & Pansion Martin, Podstrana · Car rental from Jul 7</div>
               </div>
             </div>
             <div class="cal-event">
@@ -943,7 +912,7 @@
               <div class="cal-date-block"><div class="cal-date-num" style="color:var(--accent)">13</div><div class="cal-date-day">Mon</div></div>
               <div class="cal-event-info">
                 <div class="cal-event-dest">🇭🇷 Split Returns</div>
-                <div class="cal-event-detail">6 nights total · $1,586 Airbnb + Hertz car</div>
+                <div class="cal-event-detail">6 nights total · Airbnb $1,586 + Pansion Martin $3,176 + Hertz car</div>
               </div>
             </div>
           </div>
@@ -989,29 +958,13 @@
           </div>
 
           <div class="cal-month">
-            <div class="cal-month-name">December 2026 – January 2027</div>
+            <div class="cal-month-name">December 2026</div>
             <div class="cal-event">
-              <div class="cal-bar bar-green"></div>
-              <div class="cal-date-block"><div class="cal-date-num" style="color:var(--green)">18</div><div class="cal-date-day">Fri</div></div>
+              <div class="cal-bar bar-purple"></div>
+              <div class="cal-date-block"><div class="cal-date-num" style="color:var(--muted)">—</div><div class="cal-date-day"></div></div>
               <div class="cal-event-info">
-                <div class="cal-event-dest">🇨🇴 Isla Mucura, Colombia — Hotel ✓</div>
-                <div class="cal-event-detail">Hotel Isla Mucura · Booking.com 6684070752 · No flight yet</div>
-              </div>
-            </div>
-            <div class="cal-event">
-              <div class="cal-bar bar-green"></div>
-              <div class="cal-date-block"><div class="cal-date-num" style="color:var(--green)">27</div><div class="cal-date-day">Sun</div></div>
-              <div class="cal-event-info">
-                <div class="cal-event-dest">🇲🇽 Baja Road Trip Begins — 4 hotels ✓</div>
-                <div class="cal-event-detail">La Paz (Dec 27–28) → Loreto (Dec 28–31) → La Paz (Dec 31–Jan 2) → Todos Santos (Jan 2+)</div>
-              </div>
-            </div>
-            <div class="cal-event">
-              <div class="cal-bar bar-green"></div>
-              <div class="cal-date-block"><div class="cal-date-num" style="color:var(--green)">31</div><div class="cal-date-day">Thu</div></div>
-              <div class="cal-event-info">
-                <div class="cal-event-dest">🥂 New Year's Eve — La Paz, Baja California</div>
-                <div class="cal-event-detail">Porto Vacanze Airbnb, La Paz · Whale shark season! 🦈</div>
+                <div class="cal-event-dest" style="color:var(--muted)">No trips planned yet</div>
+                <div class="cal-event-detail">Open window — Isla Mucura & Baja were Dec 2025 trips (completed). Plan something new for Dec 2026!</div>
               </div>
             </div>
           </div>
@@ -1043,7 +996,7 @@
             <div class="holiday-item">
               <div>
                 <div class="holiday-name">Independence Day</div>
-                <div class="holiday-window">You're in Croatia/Split — celebrate by the Adriatic</div>
+                <div class="holiday-window">You're in Vienna — last night at Hotel Indigo Naschmarkt 🎼</div>
               </div>
               <div class="holiday-date">Jul 4</div>
             </div>
@@ -1078,7 +1031,7 @@
             <div class="holiday-item">
               <div>
                 <div class="holiday-name">Christmas / New Year's</div>
-                <div class="holiday-window">New Year's in Baja California (La Paz) — locked in 🎉</div>
+                <div class="holiday-window">Open window — Isla Mucura & Baja happened Dec 2025. Plan Dec 2026!</div>
               </div>
               <div class="holiday-date">Dec 24–Jan 1</div>
             </div>
@@ -1087,8 +1040,12 @@
           <div style="margin-top:16px">
             <div class="card-title" style="margin-bottom:8px"><span class="dot" style="background:var(--accent2)"></span>Open Travel Windows</div>
             <div class="intel-item">
-              <div class="intel-cat">Late June (Jun 26 – Jul 7)</div>
-              <div class="intel-text">Gap between Lisbon and Split. Hotel Indigo Vienna was cancelled. Could add Berlin, Porto, or a slow travel week through Southern France.</div>
+              <div class="intel-cat">Late June (Jun 26–29)</div>
+              <div class="intel-text">3-day gap between Lisbon (Jun 26) and Vienna (Jun 29). Porto, Seville, or a short hop makes sense. Vienna Hotel Indigo is confirmed Jun 29–Jul 4.</div>
+            </div>
+            <div class="intel-item">
+              <div class="intel-cat">Vienna → Split gap (Jul 4–7)</div>
+              <div class="intel-text">Book VIE → SPU flight. 3 days to fill or fly direct Jul 7. Possible layover in Ljubljana (scenic!) or go direct via Ryanair.</div>
             </div>
             <div class="intel-item">
               <div class="intel-cat">Late Summer (Aug)</div>
@@ -1152,8 +1109,8 @@
       <div class="card">
         <div class="card-title"><span class="dot" style="background:var(--accent2)"></span>Remaining Open Routes — Points Options</div>
         <div class="intel-item"><div class="intel-cat">LIS → SPU (Split) — Europe leg</div><div class="intel-text">Book via Ryanair, EasyJet, or Vueling. ~$60–100 cash. Or include in award routing: LAX→LIS→SPU as one itinerary on KLM/AF miles.</div></div>
-        <div class="intel-item"><div class="intel-cat">LAX → CTG (Cartagena for Colombia)</div><div class="intel-text">Avianca LifeMiles: 12,500 miles one-way on Avianca. Chase UR transferable. Or cash ~$350–500.</div></div>
-        <div class="intel-item"><div class="intel-cat">LAX → SJD / LAP (Baja Mexico)</div><div class="intel-text">Alaska miles work great for Mexico. ~7,500 miles one-way. Cash tickets often $150–250 from LAX.</div></div>
+        <div class="intel-item"><div class="intel-cat">LIS → VIE (Lisbon → Vienna)</div><div class="intel-text">Ryanair, EasyJet, or Austrian Airlines. ~1.5hrs. Cash ~$50–120. Book soon — needed Jun 29.</div></div>
+        <div class="intel-item"><div class="intel-cat">VIE → SPU (Vienna → Split)</div><div class="intel-text">Croatia Airlines or Ryanair. ~1.5hrs. Cash ~$60–130. Needed Jul 4–7 to chain from Vienna to Split.</div></div>
       </div>
     </div>
 
@@ -1308,7 +1265,7 @@
           <div class="gem-tag">🌱 Food</div>
           <div class="gem-tag">🌿 Nature</div>
         </div>
-        <div class="gem-match">✓ Matches: Music, soccer, food, accessible from LA. Could combine with Isla Mucura Colombia trip (Dec 18).</div>
+        <div class="gem-match">✓ Matches: Music, soccer, food, accessible from LA. Good Dec 2026 trip candidate — open window!</div>
         <div style="margin-top:10px;font-size:11px;color:var(--muted)">Best window: Nov or with Colombia trip in December · ~$300–400 cash</div>
       </div>
 
